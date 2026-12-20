@@ -4,7 +4,7 @@ Give it your resume and a company. It researches the company on the web, checks 
 resume line by line, and gives you a match score with proof, a 7-day preparation plan,
 5 likely interview questions and a message for the recruiter.
 
-**Live demo:** https://YOUR-APP-NAME.streamlit.app  ← put your link here
+**Live demo:** https://aicareerplanner.streamlit.app/ ← put your link here
 **Built with:** LangGraph · LangChain · Groq · Tavily · ChromaDB · Streamlit
 
 ![Screenshot of the app](screenshot.png) <!-- add a screenshot called screenshot.png -->
